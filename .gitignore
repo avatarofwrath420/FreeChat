@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Environment — NEVER commit this
+.env
+
+# Database (local data)
+server/chat.db
+server/chat.db-shm
+server/chat.db-wal
+
+# Build output
+client/dist/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+.claude/
